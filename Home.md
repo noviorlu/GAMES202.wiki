@@ -1,4 +1,4 @@
-# HW0
+# GAMES202 Realtime high-quality Rendering
 ## 按照流程来就好了，我做的时候遇到几个问题标记一下
 
 1. 用Live Server，有时候会显示不出模型。
