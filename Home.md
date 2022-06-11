@@ -1,10 +1,28 @@
 # GAMES202 Realtime high-quality Rendering HWs
-### HW0
-(按照流程来就好了，我做的时候遇到几个问题标记一下)
+## HW0
+### 笔记部分
+按照流程来就好了，我做的时候遇到几个问题标记一下
 
-1. 用Live Server，有时候会显示不出模型。
-> 确认代码写的是否正确之后，在浏览器端快捷键：ctrl + R刷新多几次，或是在VSCODE多存储几次即可。
-2. PhongShader的代码不要复制pdf中的，pdf中的代码有点问题，我试了几次都不对。
+问题1. 用Live Server，有时候会显示不出模型。
+> 确认代码写的是否正确之后，在浏览器端快捷键：ctrl + R刷新，或是在VSCODE面板多save几次。
+
+问题2. PhongShader的代码不要复制pdf中的，pdf中的代码有点问题，我试了几次都不对。
 > 在shaders文件夹中有个PhongShader子文件夹，里面有Frag和Vertex的shader，复制这两个文件至Internalshader.js即可。
 
-![image](https://user-images.githubusercontent.com/77127281/172239359-ba329487-5684-4c5b-83e3-b4128431e64a.png)
+### 效果展示
+![image](https://user-images.githubusercontent.com/77127281/173199618-5ff41b72-93ce-4a2c-9d35-60b1eec12a21.png)
+
+***
+
+## HW1
+### **笔记部分**
+笔记1. [mat4](https://github.com/stackgl/gl-mat4) 使用来达成Light的MVP Transformation
+> scale; rotate;
+[lookAt](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/lookat-function)
+; [ortho](http://learnwebgl.brown37.net/08_projections/projections_ortho.html)
+
+笔记2. OpenGL中[空间变换](https://www.jianshu.com/p/4f25623366ff)
+> Local Space =_(MVP Transform)_=> Clip Space =_(Perspective Division)_=> Normalize Device Coordinate =_(ViewPort Transform)_ => Screen Space
+> * MVP Transform 在 Vertex shader 中手动完成
+> * 归一化 和 视口转换 一般情况在GPU中完成
+> * 最后输出的在Screen Space的成果会被传入 Fragment Shader
