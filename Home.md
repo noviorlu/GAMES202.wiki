@@ -12,8 +12,6 @@
 ### 效果展示
 ![image](https://user-images.githubusercontent.com/77127281/173199618-5ff41b72-93ce-4a2c-9d35-60b1eec12a21.png)
 
-***
-
 ## HW1
 ### **笔记部分**
 笔记1. [mat4](https://github.com/stackgl/gl-mat4) 使用来达成Light的MVP Transformation
