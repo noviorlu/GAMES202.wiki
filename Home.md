@@ -24,3 +24,6 @@
 > * MVP Transform 在 Vertex shader 中手动完成
 > * 归一化 和 视口转换 一般情况在GPU中完成
 > * 最后输出的在Screen Space的成果会被传入 Fragment Shader
+
+笔记3. OpenGL中vector操作
+> [Swizzling](https://www.khronos.org/opengl/wiki/Data_Type_(GLSL))
