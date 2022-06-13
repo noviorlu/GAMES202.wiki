@@ -14,7 +14,7 @@
 
 ## HW1
 ### 笔记部分
-笔记1. js 中使用 [mat4](https://github.com/stackgl/gl-mat4) 来达成Light的MVPTransformation
+#### 笔记1. js 中使用 [mat4](https://github.com/stackgl/gl-mat4) 来达成Light的MVPTransformation
 
 _因为此作业中光源固定，所以在init的时候用js计算一次后pipeline不再重复计算，使用一下方程：_
 > Model Transformation: scale, rotate
@@ -28,12 +28,12 @@ _因为此作业中光源固定，所以在init的时候用js计算一次后pipe
 > * Orthogonal的l, r, b, t, n, f控制屏幕空间内投影物体的多少，ie.控制映射空间大小
 > * 这里的数字可以随便设，但是要尽量把场景全部覆盖，自己调试一下即可
 
-笔记2. OpenGL中[空间变换](https://www.jianshu.com/p/4f25623366ff), [坐标系](https://blog.csdn.net/grace_yi/article/details/109341926)
+#### 笔记2. OpenGL中[空间变换](https://www.jianshu.com/p/4f25623366ff), [坐标系](https://blog.csdn.net/grace_yi/article/details/109341926)
 > Local Space =_(MVP Transform)_=> Clip Space =_(Perspective Division)_=> Normalize Device Coordinate =_(ViewPort Transform)_ => Screen Space
 > * MVP Transform 在 Vertex shader 中手动完成
 > * 归一化 和 视口转换 一般情况在GPU中完成
 > * 最后输出的在Screen Space的成果会被传入 Fragment Shader
 
-笔记3. OpenGL中vector操作
+#### 笔记3. OpenGL中vector操作
 > [Swizzling Syntax](https://www.khronos.org/opengl/wiki/Data_Type_(GLSL))
 > * `someVector4.xzwxy` creates a vector5 of certain pattern
