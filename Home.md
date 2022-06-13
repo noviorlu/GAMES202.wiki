@@ -27,4 +27,4 @@
 
 笔记3. OpenGL中vector操作
 > [Swizzling Syntax](https://www.khronos.org/opengl/wiki/Data_Type_(GLSL))
-> * `someVector4.xzzxy` creates a vector5 of certain pattern
+> * `someVector4.xzwxy` creates a vector5 of certain pattern
