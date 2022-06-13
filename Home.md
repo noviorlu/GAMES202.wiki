@@ -15,11 +15,10 @@
 ## HW1
 ### 笔记部分
 笔记1. js 中使用 [mat4](https://github.com/stackgl/gl-mat4) 来达成Light的MVPTransformation
-> 因为此作业中光源固定，所以在init的时候用js计算一次后pipeline不再重复计算
-> 使用一下方程：
-> * Model Transformation:       scale, rotate
-> * View Transformation:        [lookAt](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/lookat-function)
-> * Projection Transformation:  [ortho](http://learnwebgl.brown37.net/08_projections/projections_ortho.html)
+> 因为此作业中光源固定，所以在init的时候用js计算一次后pipeline不再重复计算，使用一下方程：
+> * Model Transformation: scale, rotate
+> * View Transformation: [lookAt](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/lookat-function)
+> * Projection Transformation: [ortho](http://learnwebgl.brown37.net/08_projections/projections_ortho.html)
 
 笔记2. OpenGL中[空间变换](https://www.jianshu.com/p/4f25623366ff), [坐标系](https://blog.csdn.net/grace_yi/article/details/109341926)
 > Local Space =_(MVP Transform)_=> Clip Space =_(Perspective Division)_=> Normalize Device Coordinate =_(ViewPort Transform)_ => Screen Space
