@@ -36,4 +36,4 @@ _因为此作业中光源固定，所以在init的时候用js计算一次后pipe
 
 #### 笔记3. OpenGL中vector操作
 > [Swizzling Syntax](https://www.khronos.org/opengl/wiki/Data_Type_(GLSL))
-> * `someVector4.xzwxy` creates a vector5 of certain pattern
+> * Example: `someVector4.xzwxy` creates a vector5 of certain pattern
