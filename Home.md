@@ -15,15 +15,18 @@
 ## HW1
 ### 笔记部分
 笔记1. js 中使用 [mat4](https://github.com/stackgl/gl-mat4) 来达成Light的MVPTransformation
-> 因为此作业中光源固定，所以在init的时候用js计算一次后pipeline不再重复计算，使用一下方程：
-> * Model Transformation: scale, rotate
-> * View Transformation: [lookAt](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/lookat-function)
 
-> // LookAt matrix transform camera/object from origin to LookAt direction
+_因为此作业中光源固定，所以在init的时候用js计算一次后pipeline不再重复计算，使用一下方程：_
+> Model Transformation: scale, rotate
+> * Model from Local Coordinate to world
 
-> // World rotation around camera, no need to inverse
+> View Transformation: [lookAt](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/lookat-function)
+> * LookAt matrix transform camera/object from origin to LookAt direction
+> * World rotation around camera, no need to inverse
 
-> * Projection Transformation: [ortho](http://learnwebgl.brown37.net/08_projections/projections_ortho.html)
+> Projection Transformation: [ortho](http://learnwebgl.brown37.net/08_projections/projections_ortho.html)
+> * Orthogonal的l, r, b, t, n, f控制屏幕空间内投影物体的多少，ie.控制映射空间大小
+> * 这里的数字可以随便设，但是要尽量把场景全部覆盖，自己调试一下即可
 
 笔记2. OpenGL中[空间变换](https://www.jianshu.com/p/4f25623366ff), [坐标系](https://blog.csdn.net/grace_yi/article/details/109341926)
 > Local Space =_(MVP Transform)_=> Clip Space =_(Perspective Division)_=> Normalize Device Coordinate =_(ViewPort Transform)_ => Screen Space
