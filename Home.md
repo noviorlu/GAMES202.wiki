@@ -14,7 +14,7 @@
 
 ## HW1
 ### 笔记部分
-笔记1. [mat4](https://github.com/stackgl/gl-mat4) 使用来达成Light的MVP Transformation
+笔记1. js 中使用 [mat4](https://github.com/stackgl/gl-mat4) 来达成Light的MVPTransformation
 > scale; rotate;
 [lookAt](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/lookat-function)
 ; [ortho](http://learnwebgl.brown37.net/08_projections/projections_ortho.html)
