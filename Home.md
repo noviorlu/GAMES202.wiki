@@ -15,6 +15,7 @@
 ## HW1
 ### 笔记部分
 笔记1. js 中使用 [mat4](https://github.com/stackgl/gl-mat4) 来达成Light的MVPTransformation
+> _因为此作业中光源固定，所以在init的时候用js计算一次后pipeline不再重复计算_
 > scale; rotate;
 [lookAt](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/lookat-function)
 ; [ortho](http://learnwebgl.brown37.net/08_projections/projections_ortho.html)
