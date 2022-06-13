@@ -19,7 +19,7 @@
 [lookAt](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/lookat-function)
 ; [ortho](http://learnwebgl.brown37.net/08_projections/projections_ortho.html)
 
-笔记2. OpenGL中[空间变换](https://www.jianshu.com/p/4f25623366ff)
+笔记2. OpenGL中[空间变换](https://www.jianshu.com/p/4f25623366ff), [坐标系](https://blog.csdn.net/grace_yi/article/details/109341926)
 > Local Space =_(MVP Transform)_=> Clip Space =_(Perspective Division)_=> Normalize Device Coordinate =_(ViewPort Transform)_ => Screen Space
 > * MVP Transform 在 Vertex shader 中手动完成
 > * 归一化 和 视口转换 一般情况在GPU中完成
