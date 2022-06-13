@@ -1,5 +1,5 @@
 # 从零开始的Realtime high-quality Rendering
-## HW0
+## REEEE0
 ### 笔记部分
 按照流程来就好了，我做的时候遇到几个问题标记一下
 
@@ -12,7 +12,7 @@
 ### 效果展示
 ![image](https://user-images.githubusercontent.com/77127281/173199618-5ff41b72-93ce-4a2c-9d35-60b1eec12a21.png)
 
-## HW1
+## REEEE1
 ### 笔记部分
 #### 笔记1. js 中使用 [mat4](https://github.com/stackgl/gl-mat4) 来达成Light的MVPTransform
 
