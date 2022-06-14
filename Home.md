@@ -34,14 +34,20 @@ _因为此作业中光源固定，所以在init的时候用js计算一次后pipe
 > * 归一化 和 视口转换 一般情况在GPU中完成
 > * 最后输出的在Screen Space的成果会被传入 Fragment Shader
 
-#### 笔记3. OpenGL中vector
-> [Swizzling Syntax](https://www.khronos.org/opengl/wiki/Data_Type_(GLSL)#Swizzling)
+#### 笔记3. OpenGL中Data Types
+> [Vector 的 Swizzling Syntax](https://www.khronos.org/opengl/wiki/Data_Type_(GLSL)#Swizzling)
 > * Example: `someVector4.xzwxy` creates a vector5 of certain pattern
 
-> Vector的prefix
-> * _Floating-point_ vectors do not have a prefix: `vec`; _Signed integer_ vectors: `ivec`; and _unsigned integer_ vectors: `uvec`.
-
+> DataType 的 prefix
+> * _Floating-point_ vectors do not have a prefix: `vec`; _Signed integer_ vectors: `ivec`; and _unsigned integer_ vectors: `uvec`
 
 #### 笔记4. OpenGL中sampler是什么？
-> [sampler types](https://www.khronos.org/opengl/wiki/Sampler_(GLSL)#Sampler_types)
-> * 3 categories, based on the basic data type of the Image Format of the texture that they sample from. Floating-point, signed integer, and unsigned integer. （Floating-point also covers normalized integer formats.） 
+> [Sampler Types](https://www.khronos.org/opengl/wiki/Sampler_(GLSL)#Sampler_types)
+> 3 categories：float, signed int, unsigned int。
+> 除了下面还有Shadow Sampler，可自行了解（下图中g为任意一种category）
+> ![image](https://user-images.githubusercontent.com/77127281/173623754-d108ab08-4ea9-4135-9278-33b686d82138.png)
+
+> Sampler 的 lookup function 可以在 Fragment Shader 外使用，但在 fragment shader 外 Mipmap 无法使用，（好像是因为 derivative 没被初始化？）
+> 还有一种在 Non-uniform Flow Control 的情况下，无法使用implicit derivative。NUFC指的是if statement中使用lookup table，因为有判断条件，所以不是每一次pipeline都会执行？（这一块不太确定，可能以后看懂了来修改）解决方案就是每次都执行lookup但是对取出来的数值做if操作。对于implicit derivative解决办法是dFdx/dFdy function。
+
+>最后就是如何[access](https://www.khronos.org/opengl/wiki/Sampler_(GLSL)#Basic_texture_access)了
