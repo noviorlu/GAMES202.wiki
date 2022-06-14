@@ -1,6 +1,6 @@
 # 从零开始的Realtime high-quality Rendering
 ## REEEE0
-### 笔记部分
+### 笔记部分: HARD SHADOW MAP
 按照流程来就好了，我做的时候遇到几个问题标记一下
 
 #### 问题1. 用Live Server，有时候会显示不出模型。
