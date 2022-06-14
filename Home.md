@@ -1,6 +1,6 @@
 # 从零开始的Realtime high-quality Rendering
 ## REEEE0
-### 笔记部分: HARD SHADOW MAP
+### 笔记部分
 按照流程来就好了，我做的时候遇到几个问题标记一下
 
 #### 问题1. 用Live Server，有时候会显示不出模型。
@@ -13,7 +13,7 @@
 ![image](https://user-images.githubusercontent.com/77127281/173199618-5ff41b72-93ce-4a2c-9d35-60b1eec12a21.png)
 
 ## REEEE1
-### 笔记部分
+### 笔记部分: HARD SHADOW MAP
 #### 笔记1. js 中使用 [mat4](https://github.com/stackgl/gl-mat4) 来达成Light的MVPTransform
 
 _因为此作业中光源固定，所以在init的时候用js计算一次后pipeline不再重复计算，使用一下方程：_
