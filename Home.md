@@ -34,6 +34,14 @@ _因为此作业中光源固定，所以在init的时候用js计算一次后pipe
 > * 归一化 和 视口转换 一般情况在GPU中完成
 > * 最后输出的在Screen Space的成果会被传入 Fragment Shader
 
-#### 笔记3. OpenGL中vector操作
-> [Swizzling Syntax](https://www.khronos.org/opengl/wiki/Data_Type_(GLSL))
+#### 笔记3. OpenGL中vector
+> [Swizzling Syntax](https://www.khronos.org/opengl/wiki/Data_Type_(GLSL)#Swizzling)
 > * Example: `someVector4.xzwxy` creates a vector5 of certain pattern
+
+> Vector的prefix
+> * _Floating-point_ vectors do not have a prefix: `vec`; _Signed integer_ vectors: `ivec`; and _unsigned integer_ vectors: `uvec`.
+
+
+#### 笔记4. OpenGL中sampler是什么？
+> [sampler types](https://www.khronos.org/opengl/wiki/Sampler_(GLSL)#Sampler_types)
+> * 3 categories, based on the basic data type of the Image Format of the texture that they sample from. Floating-point, signed integer, and unsigned integer. （Floating-point also covers normalized integer formats.） 
