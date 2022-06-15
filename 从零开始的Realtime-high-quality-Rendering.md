@@ -1,19 +1,19 @@
-## REEEE0
-### 笔记部分
+# REEEE0
+## 笔记部分
 按照流程来就好了，我做的时候遇到几个问题标记一下
 
-#### 问题1. 用Live Server，有时候会显示不出模型。
+### 问题1. 用Live Server，有时候会显示不出模型。
 > 确认代码写的是否正确之后，在浏览器端快捷键：ctrl + R刷新，或是在VSCODE面板多save几次。
 
-#### 问题2. PhongShader的代码不要复制pdf中的，pdf中的代码有点问题，我试了几次都不对。
+### 问题2. PhongShader的代码不要复制pdf中的，pdf中的代码有点问题，我试了几次都不对。
 > 在shaders文件夹中有个PhongShader子文件夹，里面有Frag和Vertex的shader，复制这两个文件至Internalshader.js即可。
 
-### 效果展示
+## 效果展示
 ![image](https://user-images.githubusercontent.com/77127281/173199618-5ff41b72-93ce-4a2c-9d35-60b1eec12a21.png)
 
-## REEEE1
-### 笔记部分: HARD SHADOW MAP
-#### 笔记1. js 中使用 [mat4](https://github.com/stackgl/gl-mat4) 来达成Light的MVPTransform
+# REEEE1
+## 笔记部分: HARD SHADOW MAP
+### 笔记1. js 中使用 [mat4](https://github.com/stackgl/gl-mat4) 来达成Light的MVPTransform
 
 _因为此作业中光源固定，所以在init的时候用js计算一次后pipeline不再重复计算，使用一下方程：_
 > Model Transformation: scale, rotate
@@ -27,20 +27,20 @@ _因为此作业中光源固定，所以在init的时候用js计算一次后pipe
 > * Orthogonal的l, r, b, t, n, f控制屏幕空间内投影物体的多少，ie.控制映射空间大小
 > * 这里的数字可以随便设，但是要尽量把场景全部覆盖，自己调试一下即可
 
-#### 笔记2. OpenGL中[空间变换](https://www.jianshu.com/p/4f25623366ff), [坐标系](https://blog.csdn.net/grace_yi/article/details/109341926)
+### 笔记2. OpenGL中[空间变换](https://www.jianshu.com/p/4f25623366ff), [坐标系](https://blog.csdn.net/grace_yi/article/details/109341926)
 > Local Space =_(MVP Transform)_=> Clip Space =_(Perspective Division)_=> Normalize Device Coordinate =_(ViewPort Transform)_ => Screen Space
 > * MVP Transform 在 Vertex shader 中手动完成
 > * 归一化 和 视口转换 一般情况在GPU中完成
 > * 最后输出的在Screen Space的成果会被传入 Fragment Shader
 
-#### 笔记3. OpenGL中Data Types
+### 笔记3. OpenGL中Data Types
 > [Vector 的 Swizzling Syntax](https://www.khronos.org/opengl/wiki/Data_Type_(GLSL)#Swizzling)
 > * Example: `someVector4.xzwxy` creates a vector5 of certain pattern
 
 > DataType 的 prefix
 > * _Floating-point_ vectors do not have a prefix: `vec`; _Signed integer_ vectors: `ivec`; and _unsigned integer_ vectors: `uvec`
 
-#### 笔记4. OpenGL中sampler是什么？
+### 笔记4. OpenGL中sampler是什么？
 > [Sampler Types](https://www.khronos.org/opengl/wiki/Sampler_(GLSL)#Sampler_types)
 > 3 categories：float, signed int, unsigned int。
 > 除了下面还有Shadow Sampler，可自行了解（下图中g为任意一种category）
