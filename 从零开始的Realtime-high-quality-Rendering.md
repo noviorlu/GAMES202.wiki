@@ -8,7 +8,7 @@
 ### 问题2. PhongShader的代码不要复制pdf中的，pdf中的代码有点问题，我试了几次都不对。
 > 在shaders文件夹中有个PhongShader子文件夹，里面有Frag和Vertex的shader，复制这两个文件至Internalshader.js即可。
 
-## 效果展示
+### 效果展示
 ![image](https://user-images.githubusercontent.com/77127281/173199618-5ff41b72-93ce-4a2c-9d35-60b1eec12a21.png)
 
 # REEEE1
