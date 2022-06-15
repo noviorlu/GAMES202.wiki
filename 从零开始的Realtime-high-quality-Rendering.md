@@ -1,4 +1,3 @@
-# 从零开始的Realtime high-quality Rendering
 ## REEEE0
 ### 笔记部分
 按照流程来就好了，我做的时候遇到几个问题标记一下
