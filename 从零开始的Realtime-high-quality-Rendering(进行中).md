@@ -19,12 +19,12 @@
 > Model Transformation: scale, rotate
 > * Model from Local Coordinate to world
 
-> View Transformation: [lookAt](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/lookat-function)
+> View Transformation: [lookAt()](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/lookat-function)
 > * LookAt matrix transform camera/object from origin to LookAt direction
 > * World rotation around camera, no need to inverse
 
-> Projection Transformation: [ortho](http://learnwebgl.brown37.net/08_projections/projections_ortho.html)
-> * Orthogonal的l, r, b, t, n, f控制屏幕空间内投影物体的多少，ie.控制映射空间大小
+> Projection Transformation: ortho()
+> * Orthogonal的l, r, b, t, n, f控制屏幕空间内投影物体的多少，ie.控制映射空间大小，[演示链接](http://learnwebgl.brown37.net/08_projections/projections_ortho.html)
 > * 这里的数字可以随便设，但是要尽量把场景全部覆盖，自己调试一下即可
 
 ### 笔记2. `uShadowMap`从哪来的？
@@ -40,12 +40,9 @@
 > 想要知道shadowCoord怎么算我们还得先理解一下OpenGL中的 [坐标系变换](https://blog.csdn.net/grace_yi/article/details/109341926)
 > * Local Space =_(MVP Transform)_=> Clip Space =_(Perspective Division)_=> Normalize Device Coordinate =_(ViewPort Transform)_ => Screen Space
 
-> 经笔记1描述，我们已知MVP变换矩阵已在light的initalize时完成，并在
-
-> * MVP Transform 在 Vertex shader 中手动完成
-> * 归一化 和 视口转换 一般情况在GPU中完成
-> * 最后输出的在Screen Space的成果会被传入 Fragment Shader
-
+> 经笔记1描述，我们已知MVP变换矩阵已在light的initalize时完成，并在phongVertex中使用生成`vPositionFromLight`。此坐标为clip space坐标，接下来的一步就是Perspective Division，也就是将该坐标map至[0,1]的区间
+> * 注1：不同API区间不同，DirectX为[-1,1]，OpenGL为[0,1]
+> * 注2：因为此pipeline不需要将生成结论打印至屏幕，所以说不需要做ViewPort Transform
 
 ## 笔记部分: OpenGL补充
 ### 笔记2. Data Types
