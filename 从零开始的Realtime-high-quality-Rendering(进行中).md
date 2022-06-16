@@ -36,20 +36,20 @@
 > * [fract(sth.)](https://thebookofshaders.com/glossary/?search=fract):返回数值的小数部分
 
 ## 笔记部分: OpenGL补充
-### 笔记1. OpenGL中[空间变换](https://www.jianshu.com/p/4f25623366ff), [坐标系](https://blog.csdn.net/grace_yi/article/details/109341926)
+### 笔记1. [空间变换](https://www.jianshu.com/p/4f25623366ff), [坐标系](https://blog.csdn.net/grace_yi/article/details/109341926)
 > Local Space =_(MVP Transform)_=> Clip Space =_(Perspective Division)_=> Normalize Device Coordinate =_(ViewPort Transform)_ => Screen Space
 > * MVP Transform 在 Vertex shader 中手动完成
 > * 归一化 和 视口转换 一般情况在GPU中完成
 > * 最后输出的在Screen Space的成果会被传入 Fragment Shader
 
-### 笔记2. OpenGL中Data Types
+### 笔记2. Data Types
 > [Vector 的 Swizzling Syntax](https://www.khronos.org/opengl/wiki/Data_Type_(GLSL)#Swizzling)
 > * Example: `someVector4.xzwxy` creates a vector5 of certain pattern
 
 > DataType 的 prefix
 > * _Floating-point_ vectors do not have a prefix: `vec`; _Signed integer_ vectors: `ivec`; and _unsigned integer_ vectors: `uvec`
 
-### 笔记3. OpenGL中sampler是什么？
+### 笔记3. Sampler是什么？
 > [Sampler Types](https://www.khronos.org/opengl/wiki/Sampler_(GLSL)#Sampler_types)
 > 3 categories：float, signed int, unsigned int。
 > 除了下面还有Shadow Sampler，可自行了解（下图中g为任意一种category）
