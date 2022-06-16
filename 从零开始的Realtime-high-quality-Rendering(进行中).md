@@ -1,5 +1,5 @@
 # REEEE0
-### 笔记部分
+## 笔记部分: Mark Questions
 按照流程来就好了，我做的时候遇到几个问题标记一下
 
 ### 问题1. 用Live Server，有时候会显示不出模型。
@@ -8,11 +8,11 @@
 ### 问题2. PhongShader的代码不要复制pdf中的，pdf中的代码有点问题，我试了几次都不对。
 > 在shaders文件夹中有个PhongShader子文件夹，里面有Frag和Vertex的shader，复制这两个文件至Internalshader.js即可。
 
-### 效果展示
+## 效果展示
 ![image](https://user-images.githubusercontent.com/77127281/173199618-5ff41b72-93ce-4a2c-9d35-60b1eec12a21.png)
 
 # REEEE1
-### 笔记部分: HARD SHADOW MAP
+## 笔记部分: HARD SHADOW MAP
 ### 笔记1. js 中使用 [mat4](https://github.com/stackgl/gl-mat4) 来达成Light的MVPTransform
 
 _因为此作业中光源固定，所以在init的时候用js计算一次后pipeline不再重复计算，使用一下方程：_
@@ -27,7 +27,7 @@ _因为此作业中光源固定，所以在init的时候用js计算一次后pipe
 > * Orthogonal的l, r, b, t, n, f控制屏幕空间内投影物体的多少，ie.控制映射空间大小
 > * 这里的数字可以随便设，但是要尽量把场景全部覆盖，自己调试一下即可
 
-### 笔记2. `uShadowMap`从哪来的？
+## 笔记2. `uShadowMap`从哪来的？
 > 对于场景中的每个**物体**都会默认附带一个`ShadowMaterial`材质，并会在调用`loadOBJ`时添加到 WebGLRenderer 的`shadowMeshes[]`中。当光源参数`hasShadowMap`为 true 时，作业框架将开启 Shadow Map 功能，在正式渲染场景之前会以`ShadowMaterial`材质先渲染一遍`shadowMeshes[]`中的物体，从而生成我们需要的`ShadowMap`。
 
 > `ShadowMaterial`将使用 Shader/shadowShader 文件夹下的顶点和片元着色器。实现该材质的重点是要向 ShadowVertex.glsl 传递正确的 uLightMVP变量。（标注：在loadOBJ中已经使用`CalcLightMVP`将 lightMVP 存成 class member 后以`uniform`格式传入shader）
