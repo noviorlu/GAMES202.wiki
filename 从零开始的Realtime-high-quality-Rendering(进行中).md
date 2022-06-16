@@ -23,7 +23,7 @@
 > * LookAt matrix transform camera/object from origin to LookAt direction
 > * World rotation around camera, no need to inverse
 
-> Projection Transformation: ortho()
+> Projection Transformation: [ortho()](https://zhuanlan.zhihu.com/p/144329075)
 > * Orthogonal的l, r, b, t, n, f控制屏幕空间内投影物体的多少，ie.控制映射空间大小，[演示链接](http://learnwebgl.brown37.net/08_projections/projections_ortho.html)
 > * 这里的数字可以随便设，但是要尽量把场景全部覆盖，自己调试一下即可
 
