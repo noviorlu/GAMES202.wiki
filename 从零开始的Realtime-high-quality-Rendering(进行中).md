@@ -32,7 +32,8 @@
 
 > `ShadowMaterial`将使用 Shader/shadowShader 文件夹下的顶点和片元着色器。实现该材质的重点是要向 ShadowVertex.glsl 传递正确的 uLightMVP变量。（标注：在loadOBJ中已经使用`CalcLightMVP`将 lightMVP 存成 class member 后以`uniform`格式传入shader）
 
-> 注：关于`pack`和`unpack`，在shadowFrag中导出的是一个highp（16bit）的depth value，为了将highperception的值存入shadowMap（rgba：vect4）老师做了一次 bitshift 将float值转成vect4（32bit，8bit为一个val）。所以在读取depth value的时候自然要做一个 reverse bitshift 也就是`unpack`。
+> 关于`pack`和`unpack`，在shadowFrag中导出的是一个highp（16bit）的depth value，为了将highperception的值存入shadowMap（rgba：vect4）老师做了一次 bitshift 将float值转成vect4（32bit，8bit为一个val）。所以在读取depth value的时候自然要做一个 reverse bitshift 也就是`unpack`。
+> * [fract(sth.)](https://thebookofshaders.com/glossary/?search=fract):返回数值的小数部分
 
 ## 笔记部分: OpenGL补充
 ### 笔记1. OpenGL中[空间变换](https://www.jianshu.com/p/4f25623366ff), [坐标系](https://blog.csdn.net/grace_yi/article/details/109341926)
