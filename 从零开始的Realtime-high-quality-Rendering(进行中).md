@@ -14,8 +14,8 @@
 # REEEE1
 ## 笔记部分: HARD SM
 ### 笔记1. js 中使用 [mat4](https://github.com/stackgl/gl-mat4) 来实现Light的MVP
+> 因为此作业中光源固定，所以在init的时候用js计算一次后pipeline不再重复计算，使用一下方程：
 
-_因为此作业中光源固定，所以在init的时候用js计算一次后pipeline不再重复计算，使用一下方程：_
 > Model Transformation: scale, rotate
 > * Model from Local Coordinate to world
 
@@ -31,6 +31,8 @@ _因为此作业中光源固定，所以在init的时候用js计算一次后pipe
 > 对于场景中的每个**物体**都会默认附带一个`ShadowMaterial`材质，并会在调用`loadOBJ`时添加到 WebGLRenderer 的`shadowMeshes[]`中。当光源参数`hasShadowMap`为 true 时，作业框架将开启 Shadow Map 功能，在正式渲染场景之前会以`ShadowMaterial`材质先渲染一遍`shadowMeshes[]`中的物体，从而生成我们需要的`ShadowMap`。
 
 > `ShadowMaterial`将使用 Shader/shadowShader 文件夹下的顶点和片元着色器。实现该材质的重点是要向 ShadowVertex.glsl 传递正确的 uLightMVP变量。（标注：在loadOBJ中已经使用`CalcLightMVP`将 lightMVP 存成 class member 后以`uniform`格式传入shader）
+
+> 注：关于`pack`和`unpack`，在shadowFrag中导出的是一个highp（16bit）的depth value，为了将highperception的值存入shadowMap（rgba：vect4）老师做了一次 bitshift 将float值转成vect4（32bit，8bit为一个val）。所以在读取depth value的时候自然要做一个 reverse bitshift 也就是`unpack`。
 
 ## 笔记部分: OpenGL补充
 ### 笔记1. OpenGL中[空间变换](https://www.jianshu.com/p/4f25623366ff), [坐标系](https://blog.csdn.net/grace_yi/article/details/109341926)
