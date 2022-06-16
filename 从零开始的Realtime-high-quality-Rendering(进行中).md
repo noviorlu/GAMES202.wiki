@@ -40,7 +40,7 @@
 > 想要知道shadowCoord怎么算我们还得先理解一下OpenGL中的 [坐标系变换](https://blog.csdn.net/grace_yi/article/details/109341926)
 > * Local Space =_(MVP Transform)_=> Clip Space =_(Perspective Division)_=> Normalize Device Coordinate =_(ViewPort Transform)_ => Screen Space
 
-> 经笔记1描述，我们已知MVP变换矩阵已在light的initalize时完成，并在phongVertex中使用生成`vPositionFromLight`。此坐标为clip space坐标，接下来的一步就是Perspective Division，也就是将该坐标map至[0,1]的区间（本质上就是vector的归一化）
+> 经笔记1描述，我们已知MVP变换矩阵已在light的initalize时完成，并在phongVertex中使用生成`vPositionFromLight`。此坐标为clip space坐标，接下来的一步就是Perspective Division，也就是将该坐标map至[0,1]的区间（本质上就是vector的归一化），因为之前做的是ortho projection，坐标系范围为[-1,1]^3。所以只需要将[-1,1]变化为[0,1]即可
 > * 注1：不同API区间不同，DirectX为[-1,1]，OpenGL为[0,1]
 > * 注2：因为此pipeline不需要将生成结论打印至屏幕，所以说不需要做ViewPort Transform
 
