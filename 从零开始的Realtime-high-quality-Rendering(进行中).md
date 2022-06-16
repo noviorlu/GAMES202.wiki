@@ -2,10 +2,10 @@
 ## 笔记部分: Mark Questions
 按照流程来就好了，我做的时候遇到几个问题标记一下
 
-### 问题1. 用Live Server，有时候会显示不出模型。
+### 问题1. 用Live Server，有时会显示不出模型
 > 确认代码写的是否正确之后，在浏览器端快捷键：ctrl + R刷新，或是在VSCODE面板多save几次。
 
-### 问题2. PhongShader的代码不要复制pdf中的，pdf中的代码有点问题，我试了几次都不对。
+### 问题2. PhongShader的代码不要复制pdf中的
 > 在shaders文件夹中有个PhongShader子文件夹，里面有Frag和Vertex的shader，复制这两个文件至Internalshader.js即可。
 
 ## 效果展示
@@ -13,7 +13,7 @@
 
 # REEEE1
 ## 笔记部分: HARD SHADOW MAP
-### 笔记1. js 中使用 [mat4](https://github.com/stackgl/gl-mat4) 来达成Light的MVPTransform
+### 笔记1. js 中使用 [mat4](https://github.com/stackgl/gl-mat4) 来实现Light的MVP
 
 _因为此作业中光源固定，所以在init的时候用js计算一次后pipeline不再重复计算，使用一下方程：_
 > Model Transformation: scale, rotate
