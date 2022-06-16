@@ -35,13 +35,19 @@
 > 关于`pack`和`unpack`，在shadowFrag中导出的是一个highp（16bit）的depth value，为了将highperception的值存入shadowMap（rgba：vect4）老师做了一次 bitshift 将float值转成vect4（32bit，8bit为一个val）。所以在读取depth value的时候自然要做一个 reverse bitshift 也就是`unpack`。
 > * [fract(sth.)](https://thebookofshaders.com/glossary/?search=fract):返回数值的小数部分
 
-## 笔记部分: OpenGL补充
-### 笔记1. [空间变换](https://www.jianshu.com/p/4f25623366ff), [坐标系](https://blog.csdn.net/grace_yi/article/details/109341926)
-> Local Space =_(MVP Transform)_=> Clip Space =_(Perspective Division)_=> Normalize Device Coordinate =_(ViewPort Transform)_ => Screen Space
+### 笔记3. `shadowCoord`怎么算？
+
+> 想要知道shadowCoord怎么算我们还得先理解一下OpenGL中的 [坐标系变换](https://blog.csdn.net/grace_yi/article/details/109341926)
+> * Local Space =_(MVP Transform)_=> Clip Space =_(Perspective Division)_=> Normalize Device Coordinate =_(ViewPort Transform)_ => Screen Space
+
+> 经笔记1描述，我们已知MVP变换矩阵已在light的initalize时完成，并在
+
 > * MVP Transform 在 Vertex shader 中手动完成
 > * 归一化 和 视口转换 一般情况在GPU中完成
 > * 最后输出的在Screen Space的成果会被传入 Fragment Shader
 
+
+## 笔记部分: OpenGL补充
 ### 笔记2. Data Types
 > [Vector 的 Swizzling Syntax](https://www.khronos.org/opengl/wiki/Data_Type_(GLSL)#Swizzling)
 > * Example: `someVector4.xzwxy` creates a vector5 of certain pattern
