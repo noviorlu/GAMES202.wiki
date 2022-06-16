@@ -53,5 +53,8 @@ _因为此作业中光源固定，所以在init的时候用js计算一次后pipe
 ![image](https://user-images.githubusercontent.com/77127281/173891542-1dff8828-f3f4-4297-b02c-31a20309bbba.png)
 
 ### 笔记5. `uShadowMap`从哪来的？
-> 对于场景中的每个**物体**都会默认附带一个`ShadowMaterial`材质，并会在调用`loadOBJ`时添加到 WebGLRenderer 的`shadowMeshes[]`中。当光源参数`hasShadowMap`为`true`时，作业框架将开启`Shadow Map`功能，在正式渲染场景之前会以`ShadowMaterial`材质先渲染一遍`shadowMeshes[]`中的物体，从而生成我们需要的`ShadowMap`。
+> 对于场景中的每个**物体**都会默认附带一个`ShadowMaterial`材质，并会在调用`loadOBJ`时添加到 WebGLRenderer 的`shadowMeshes[]`中。当光源参数`hasShadowMap`为 true 时，作业框架将开启 Shadow Map 功能，在正式渲染场景之前会以`ShadowMaterial`材质先渲染一遍`shadowMeshes[]`中的物体，从而生成我们需要的`ShadowMap`。
+
+> `ShadowMaterial`将使用 Shader/shadowShader 文件夹下的顶点和片元着色器。实现该材质的重点是要向 ShadowVertex.glsl 传递正确的 uLightMVP变量。（标注：在loadOBJ中已经使用`CalcLightMVP`将 lightMVP 存成 class member 后以`uniform`格式传入shader）
+
 
