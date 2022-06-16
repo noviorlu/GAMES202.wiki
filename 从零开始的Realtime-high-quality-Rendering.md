@@ -54,3 +54,4 @@ _因为此作业中光源固定，所以在init的时候用js计算一次后pipe
 
 ### 笔记5. shadowMap运行逻辑
 > * loadOBJ.js 中初始化了`material`和`shadowMaterial`，初始化这两个class内调用CalcLightMVP,目前loadOBJ中传入的`Scale`和`Translation`是一样的所以再`phongMaterial`和`shadowMaterial`中生成的`uLightMVP`大抵上是一样的。
+> * glsl 的执行顺序是
