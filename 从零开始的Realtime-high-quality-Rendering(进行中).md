@@ -16,8 +16,9 @@
 ### 笔记1. 使用[mat4](https://github.com/stackgl/gl-mat4)来实现Light的MVP
 > 因为此作业中光源固定，所以在init的时候用js计算一次后pipeline不再重复计算，使用一下方程：
 
-> Model Transformation: scale, rotate
+> Model Transformation: translate, scale, rotate
 > * Model from Local Coordinate to world
+> * **注：一定到先translate再scale！！！！！！否则出来的阴影是错的**
 
 > View Transformation: [lookAt()](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/lookat-function)
 > * LookAt matrix transform camera/object from origin to LookAt direction
