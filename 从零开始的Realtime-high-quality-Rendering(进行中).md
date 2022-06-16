@@ -49,5 +49,9 @@ _因为此作业中光源固定，所以在init的时候用js计算一次后pipe
 > Sampler 的 lookup function 可以在 Fragment Shader 外使用，但在 fragment shader 外 Mipmap 无法使用，（好像是因为 derivative 没被初始化？）
 > 还有一种在 Non-uniform Flow Control 的情况下，无法使用implicit derivative。NUFC指的是if statement中使用lookup table，因为有判断条件，所以不是每一次pipeline都会执行？（这一块不太确定，可能以后看懂了来修改）解决方案就是每次都执行lookup但是对取出来的数值做if操作。对于implicit derivative解决办法是dFdx/dFdy function。
 
->最后就是如何[access](https://www.khronos.org/opengl/wiki/Sampler_(GLSL)#Basic_texture_access)了，[据说是texture2D再GLSL3.3中将不再使用](https://stackoverflow.com/questions/12307278/texture-vs-texture2d-in-glsl)，不过GAMES202中我们还是使用该function。
+> 最后就是如何[access](https://www.khronos.org/opengl/wiki/Sampler_(GLSL)#Basic_texture_access)了，[据说是texture2D再GLSL3.3中将不再使用](https://stackoverflow.com/questions/12307278/texture-vs-texture2d-in-glsl)，不过GAMES202中我们还是使用该function。
 ![image](https://user-images.githubusercontent.com/77127281/173891542-1dff8828-f3f4-4297-b02c-31a20309bbba.png)
+
+### 笔记5. `uShadowMap`从哪来的？
+> 对于场景中的每个**物体**都会默认附带一个`ShadowMaterial`材质，并会在调用`loadOBJ`时添加到 WebGLRenderer 的`shadowMeshes[]`中。当光源参数`hasShadowMap`为`true`时，作业框架将开启`Shadow Map`功能，在正式渲染场景之前会以`ShadowMaterial`材质先渲染一遍`shadowMeshes[]`中的物体，从而生成我们需要的`ShadowMap`。
+
