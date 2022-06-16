@@ -51,7 +51,3 @@ _因为此作业中光源固定，所以在init的时候用js计算一次后pipe
 
 >最后就是如何[access](https://www.khronos.org/opengl/wiki/Sampler_(GLSL)#Basic_texture_access)了，[据说是texture2D再GLSL3.3中将不再使用](https://stackoverflow.com/questions/12307278/texture-vs-texture2d-in-glsl)，不过GAMES202中我们还是使用该function。
 ![image](https://user-images.githubusercontent.com/77127281/173891542-1dff8828-f3f4-4297-b02c-31a20309bbba.png)
-
-### 笔记5. shadowMap运行逻辑
-> * loadOBJ.js 中初始化了`material`和`shadowMaterial`，初始化这两个class内调用CalcLightMVP,目前loadOBJ中传入的`Scale`和`Translation`是一样的所以再`phongMaterial`和`shadowMaterial`中生成的`uLightMVP`大抵上是一样的。
-> * glsl 的执行顺序是
