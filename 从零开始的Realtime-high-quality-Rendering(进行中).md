@@ -27,12 +27,12 @@ _因为此作业中光源固定，所以在init的时候用js计算一次后pipe
 > * Orthogonal的l, r, b, t, n, f控制屏幕空间内投影物体的多少，ie.控制映射空间大小
 > * 这里的数字可以随便设，但是要尽量把场景全部覆盖，自己调试一下即可
 
-## 笔记2. `uShadowMap`从哪来的？
+### 笔记2. `uShadowMap`从哪来的？
 > 对于场景中的每个**物体**都会默认附带一个`ShadowMaterial`材质，并会在调用`loadOBJ`时添加到 WebGLRenderer 的`shadowMeshes[]`中。当光源参数`hasShadowMap`为 true 时，作业框架将开启 Shadow Map 功能，在正式渲染场景之前会以`ShadowMaterial`材质先渲染一遍`shadowMeshes[]`中的物体，从而生成我们需要的`ShadowMap`。
 
 > `ShadowMaterial`将使用 Shader/shadowShader 文件夹下的顶点和片元着色器。实现该材质的重点是要向 ShadowVertex.glsl 传递正确的 uLightMVP变量。（标注：在loadOBJ中已经使用`CalcLightMVP`将 lightMVP 存成 class member 后以`uniform`格式传入shader）
 
-### 笔记部分: OpenGL补充
+## 笔记部分: OpenGL补充
 ### 笔记1. OpenGL中[空间变换](https://www.jianshu.com/p/4f25623366ff), [坐标系](https://blog.csdn.net/grace_yi/article/details/109341926)
 > Local Space =_(MVP Transform)_=> Clip Space =_(Perspective Division)_=> Normalize Device Coordinate =_(ViewPort Transform)_ => Screen Space
 > * MVP Transform 在 Vertex shader 中手动完成
