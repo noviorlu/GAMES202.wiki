@@ -8,7 +8,6 @@
 ### 问题2. PhongShader的代码不要复制pdf中的
 > 在shaders文件夹中有个PhongShader子文件夹，里面有Frag和Vertex的shader，复制这两个文件至Internalshader.js即可。
 
-## 效果展示
 ![image](https://user-images.githubusercontent.com/77127281/173199618-5ff41b72-93ce-4a2c-9d35-60b1eec12a21.png)
 
 # REEEE1
@@ -44,6 +43,8 @@
 > 经笔记1描述，我们已知MVP变换矩阵已在light的initalize时完成，并在phongVertex中使用生成`vPositionFromLight`。此坐标为clip space坐标，接下来的一步就是Perspective Division，也就是将该坐标map至[0,1]的区间（本质上就是vector的归一化），因为之前做的是ortho projection，坐标系范围为[-1,1]^3。所以只需要将[-1,1]变化为[0,1]即可
 > * 注1：不同API区间不同，DirectX为[-1,1]，OpenGL为[0,1]
 > * 注2：因为此pipeline不需要将生成结论打印至屏幕，所以说不需要做ViewPort Transform
+
+![image](https://user-images.githubusercontent.com/77127281/174169255-bf497c19-54e7-4a80-a755-75df4e395444.png)
 
 ## 笔记部分: OpenGL补充
 ### 笔记2. Data Types
