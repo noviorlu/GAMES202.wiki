@@ -25,7 +25,7 @@
 
 > Projection Transformation: [ortho()](https://zhuanlan.zhihu.com/p/144329075)
 > * Orthogonal的l, r, b, t, n, f控制屏幕空间内投影物体的多少，ie.控制映射空间大小，[演示链接](http://learnwebgl.brown37.net/08_projections/projections_ortho.html)
-> * 这里的数字可以随便设，但是要尽量把场景全部覆盖，自己调试一下即可
+> * 这里的数字可以随便设，但是要尽量把场景全部覆盖，自己调试一下即可（后期注：尽可能的将范围调小，因为屏幕空间采样是有限的，所以说范围越大shadow上的锯齿就越严重）
 
 ### 笔记2. `uShadowMap`从哪来的？
 > 对于场景中的每个**物体**都会默认附带一个`ShadowMaterial`材质，并会在调用`loadOBJ`时添加到 WebGLRenderer 的`shadowMeshes[]`中。当光源参数`hasShadowMap`为 true 时，作业框架将开启 Shadow Map 功能，在正式渲染场景之前会以`ShadowMaterial`材质先渲染一遍`shadowMeshes[]`中的物体，从而生成我们需要的`ShadowMap`。
@@ -44,7 +44,7 @@
 > * 注1：不同API区间不同，DirectX为[-1,1]，OpenGL为[0,1]
 > * 注2：因为此pipeline不需要将生成结论打印至屏幕，所以说不需要做ViewPort Transform
 
-![image](https://user-images.githubusercontent.com/77127281/174169255-bf497c19-54e7-4a80-a755-75df4e395444.png)
+![image](https://user-images.githubusercontent.com/77127281/174194497-a04b7274-3128-40e8-b07f-d5d35f799db9.png)
 
 ## 笔记部分: OpenGL补充
 ### 笔记2. Data Types
