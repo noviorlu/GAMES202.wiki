@@ -12,7 +12,7 @@
 ![image](https://user-images.githubusercontent.com/77127281/173199618-5ff41b72-93ce-4a2c-9d35-60b1eec12a21.png)
 
 # REEEE1
-## 笔记部分: HARD SHADOW MAP
+## 笔记部分: HARD SM
 ### 笔记1. js 中使用 [mat4](https://github.com/stackgl/gl-mat4) 来实现Light的MVP
 
 _因为此作业中光源固定，所以在init的时候用js计算一次后pipeline不再重复计算，使用一下方程：_
