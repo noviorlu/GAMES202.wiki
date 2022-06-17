@@ -34,7 +34,7 @@
 
 # PCF
 ## 笔记1：[Uniform](https://mathworld.wolfram.com/DiskPointPicking.html) / Poission [Disk Sampling](https://codepen.io/arkhamwjz/pen/MWbqJNG?editors=1010) 
-在代码中我们可以看见两个需要传入[Random Seed](https://baike.baidu.com/item/%E9%9A%8F%E6%9C%BA%E7%A7%8D%E5%AD%90/9844665)的采样方程`poissonDiskSamples`和`uniformDiskSamples`，这两个方程会运算出以[0,0]点为圆心，1为半径的圆范围内随机生成的点，并将这些点存入`poissonDisk`组。我们需要做的就是将这个圆先**按比例扩大radius**后**平移至`shadowCoord.xy`**得到一系列采样点。（或是更改sample function直接传入radius参数）
+在代码中我们可以看见两个需要传入[Random Seed](https://baike.baidu.com/item/%E9%9A%8F%E6%9C%BA%E7%A7%8D%E5%AD%90/9844665)的采样方程`poissonDiskSamples`和`uniformDiskSamples`，这两个方程会运算出以[0,0]点为圆心，1为半径的圆范围内随机生成的点，并将这些点存入`poissonDisk`组。我们需要做的就是将这个圆先**按比例扩大radius**后**平移至**`shadowCoord.xy`得到一系列采样点。（或是更改sample function直接传入radius参数）
 
 # OpenGL补充
 ## 笔记1. Data Types
