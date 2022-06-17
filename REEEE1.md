@@ -32,7 +32,10 @@
 
 ![image](https://user-images.githubusercontent.com/77127281/174194497-a04b7274-3128-40e8-b07f-d5d35f799db9.png)
 
-# 笔记部分: OpenGL补充
+# PCF
+## 笔记1：[uniform disk sampling](https://mathworld.wolfram.com/DiskPointPicking.html)
+
+# OpenGL补充
 ## 笔记1. Data Types
 [Vector 的 Swizzling Syntax](https://www.khronos.org/opengl/wiki/Data_Type_(GLSL)#Swizzling)
 > Example: `someVector4.xzwxy` creates a vector5 of certain pattern
@@ -51,6 +54,3 @@ DataType 的 prefix
 
 最后就是如何[access](https://www.khronos.org/opengl/wiki/Sampler_(GLSL)#Basic_texture_access)了，[据说是texture2D再GLSL3.3中将不再使用](https://stackoverflow.com/questions/12307278/texture-vs-texture2d-in-glsl)，不过GAMES202中我们还是使用该function。
 ![image](https://user-images.githubusercontent.com/77127281/173891542-1dff8828-f3f4-4297-b02c-31a20309bbba.png)
-
-# 笔记部分：PCF
-### 笔记1：[uniform disk sampling](https://mathworld.wolfram.com/DiskPointPicking.html)
