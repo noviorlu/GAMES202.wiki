@@ -1,5 +1,5 @@
 # HARD SM
-## 笔记1. 使用[mat4](https://github.com/stackgl/gl-mat4)来实现Light的MVP
+## 笔记1. 使用[mat4](https://github.com/stackgl/gl-mat4)实现LightMVP
 因为此作业中光源固定，所以在init的时候用js计算一次后pipeline不再重复计算，使用一下方程：
 > Model Transformation: translate, scale, rotate
 > * Model from Local Coordinate to world
