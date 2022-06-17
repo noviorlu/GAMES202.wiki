@@ -1,6 +1,4 @@
-
-# REEEE1
-## 笔记部分: HARD SM
+# 笔记部分: HARD SM
 ### 笔记1. 使用[mat4](https://github.com/stackgl/gl-mat4)来实现Light的MVP
 > 因为此作业中光源固定，所以在init的时候用js计算一次后pipeline不再重复计算，使用一下方程：
 
@@ -35,15 +33,15 @@
 
 ![image](https://user-images.githubusercontent.com/77127281/174194497-a04b7274-3128-40e8-b07f-d5d35f799db9.png)
 
-## 笔记部分: OpenGL补充
-### 笔记2. Data Types
+# 笔记部分: OpenGL补充
+### 笔记1. Data Types
 > [Vector 的 Swizzling Syntax](https://www.khronos.org/opengl/wiki/Data_Type_(GLSL)#Swizzling)
 > * Example: `someVector4.xzwxy` creates a vector5 of certain pattern
 
 > DataType 的 prefix
 > * _Floating-point_ vectors do not have a prefix: `vec`; _Signed integer_ vectors: `ivec`; and _unsigned integer_ vectors: `uvec`
 
-### 笔记3. Sampler是什么？
+### 笔记2. Sampler是什么？
 > [Sampler Types](https://www.khronos.org/opengl/wiki/Sampler_(GLSL)#Sampler_types)
 > 3 categories：float, signed int, unsigned int。
 > 除了下面还有Shadow Sampler，可自行了解（下图中g为任意一种category）
@@ -55,5 +53,5 @@
 > 最后就是如何[access](https://www.khronos.org/opengl/wiki/Sampler_(GLSL)#Basic_texture_access)了，[据说是texture2D再GLSL3.3中将不再使用](https://stackoverflow.com/questions/12307278/texture-vs-texture2d-in-glsl)，不过GAMES202中我们还是使用该function。
 ![image](https://user-images.githubusercontent.com/77127281/173891542-1dff8828-f3f4-4297-b02c-31a20309bbba.png)
 
-## 笔记部分：PCF
+# 笔记部分：PCF
 ### 笔记1：[uniform disk sampling](https://mathworld.wolfram.com/DiskPointPicking.html)
