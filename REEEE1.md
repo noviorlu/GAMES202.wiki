@@ -44,7 +44,7 @@
 DataType 的 prefix
 > _Floating-point_ vectors do not have a prefix: `vec`; _Signed integer_ vectors: `ivec`; and _unsigned integer_ vectors: `uvec`
 
-## 笔记2. Sampler是什么？
+## 笔记2. Sampler是什么？（texture）
 [Sampler Types](https://www.khronos.org/opengl/wiki/Sampler_(GLSL)#Sampler_types)
 3 categories：float, signed int, unsigned int。
 除了下面还有Shadow Sampler，可自行了解（下图中g为任意一种category）
