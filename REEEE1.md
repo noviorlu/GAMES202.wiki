@@ -39,7 +39,8 @@
 ![image](https://user-images.githubusercontent.com/77127281/174400954-af2995f4-66a3-481d-a7c9-cdb56b7f107e.png)
 
 # PCSS
-## 笔记1：只有avgBlockerDepth需要注意一下只算 current Viewing Depth > shadowMap Depth => Viewing Depth 比 ShadowMap Depth 深 => 此pixel被block
+## 笔记1：BlockerDepth 和 Penumbra
+只有avgBlockerDepth需要注意一下只算 current Viewing Depth > shadowMap Depth => Viewing Depth 比 ShadowMap Depth 深 => 此pixel被block
 * 注1：记得做blockerCounter为 0 的error check，若counter为0则visibility直接返回1.0
 * 注2：计算Penumbra时的WLIGHT需要自定义（光源大小），以及Penumbra计算后可以直接乘到STRIDE_SIZE上，之后就是调参了
 ![image](https://user-images.githubusercontent.com/77127281/174927903-a92cadb3-8574-4db1-a1f5-c4a80489c323.png)
