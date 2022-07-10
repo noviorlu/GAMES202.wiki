@@ -3,3 +3,5 @@
 * 方法：离线渲染Path Tracing预计算**light **& **light transport**存储成SH
 * 成果：全局光照
 * 缺点：几何信息固定 ==》 不能动态场景，物体不可变动
+
+[prt Compile](https://wjakob.github.io/nori/#guidelines)
