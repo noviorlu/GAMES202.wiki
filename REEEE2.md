@@ -5,7 +5,7 @@
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/190946852-3a163288-fa59-4e05-a786-cd9703d41c80.png">
 
 ## 关于cubemapFaceDirecion （[论坛解释](https://games-cn.org/forums/topic/zuoye2-licubemapfacedirections-shishenme/)）
-数组中第一与第二个方向分别为u和v的方向，第三个方向为面facing的方向
+数组中第一与第二个方向分别为u和v的方向，第三个方向为面facing的方向（posx可能有些问题）
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/77127281/191861759-c57b1d4c-dfed-4a49-ac81-b056e97ec4ba.png">
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/77127281/191865585-84a6c655-c4b2-476a-b89f-b9f5bba7e880.png">
 
