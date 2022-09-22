@@ -1,4 +1,5 @@
 # Glossy Precomputed Radiance Transfer
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/77127281/190879855-61c2d7e2-4742-4e85-81ed-d29194e8ec60.png">
 
 ## [球谐函数](https://zhuanlan.zhihu.com/p/368031242)
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/77127281/190946852-3a163288-fa59-4e05-a786-cd9703d41c80.png">
@@ -12,4 +13,3 @@
 
 [Projection of Function](https://www.youtube.com/watch?v=uF3kxt2pPJk)
 
-<img width="400" alt="image" src="https://user-images.githubusercontent.com/77127281/190879855-61c2d7e2-4742-4e85-81ed-d29194e8ec60.png">
