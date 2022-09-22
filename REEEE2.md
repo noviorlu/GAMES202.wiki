@@ -5,9 +5,10 @@
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/77127281/190946852-3a163288-fa59-4e05-a786-cd9703d41c80.png">
 
 ## 关于cubemapFaceDirecion （[论坛解释](https://games-cn.org/forums/topic/zuoye2-licubemapfacedirections-shishenme/)）
-将六张cubemap的Resolution map至一个sphere上，可见cubemapDirs最后为Resolution = 6 x width x height 的 vector sphere
+
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/77127281/191861759-c57b1d4c-dfed-4a49-ac81-b056e97ec4ba.png">
 
+将六张cubemap的Resolution map至一个sphere上，可见cubemapDirs最后为Resolution = 6 x width x height 的 vector sphere
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/77127281/191831631-b0c159f7-546c-4f29-9e46-cb8bb1b8a49d.png">
 <img width="200" alt="image" src="https://user-images.githubusercontent.com/77127281/191834425-0b566bb5-5880-48ed-9e5d-c7aab886a2b9.png">
 
