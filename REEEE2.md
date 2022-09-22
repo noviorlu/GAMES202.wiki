@@ -4,7 +4,7 @@
 [Projection of Function](https://www.youtube.com/watch?v=uF3kxt2pPJk)
 
 # [球谐函数](https://zhuanlan.zhihu.com/p/368031242)
-<img width="414" alt="image" src="https://user-images.githubusercontent.com/77127281/190946852-3a163288-fa59-4e05-a786-cd9703d41c80.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/77127281/190946852-3a163288-fa59-4e05-a786-cd9703d41c80.png">
 
 # 关于cubemapFaceDirecion
 将六张cubemap的Resolution map至一个sphere上，可见cubemapDirs最后为Resolution = 6 x width x height 的 vector sphere
