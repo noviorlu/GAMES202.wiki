@@ -1,9 +1,8 @@
 # Glossy Precomputed Radiance Transfer
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/77127281/190879855-61c2d7e2-4742-4e85-81ed-d29194e8ec60.png">
 
-## 笔记1：[球谐函数](https://zhuanlan.zhihu.com/p/368031242)
-<img width="400" alt="image" src="https://user-images.githubusercontent.com/77127281/190946852-3a163288-fa59-4e05-a786-cd9703d41c80.png">
-<img width="400" alt="image" src="https://user-images.githubusercontent.com/77127281/191877557-2817a06b-9590-48ca-b70c-3a908abfc599.png">
+## 笔记1：[球谐函数投影所得系数](https://zhuanlan.zhihu.com/p/368031242)
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/191877557-2817a06b-9590-48ca-b70c-3a908abfc599.png">
 
 ## 笔记2：关于cubemap（[论坛解释](https://games-cn.org/forums/topic/zuoye2-licubemapfacedirections-shishenme/)）
 > "我们将 cubemap 的 6 张贴图上每个像素对应的单位方向向量保存在 cubemapDirs 中。对于第 i 张贴图上坐标为 (x,y) 的方向向量你可以通过 cubemapDirs[i * width * height + y * width + x] 来访问，其中 width 和 height 分别表示贴图的宽和高。"
