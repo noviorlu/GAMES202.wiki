@@ -9,6 +9,7 @@
 * dwi有方程CalcArea。
 
 只需将其组合便可完成预计算环境光照算法部分。
+
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/191877557-2817a06b-9590-48ca-b70c-3a908abfc599.png">
 
 ## 笔记2：关于cubemap（[论坛解释](https://games-cn.org/forums/topic/zuoye2-licubemapfacedirections-shishenme/)）
