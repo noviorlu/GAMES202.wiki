@@ -4,7 +4,6 @@
 ## 笔记1：关于cubemap（[论坛解释](https://games-cn.org/forums/topic/zuoye2-licubemapfacedirections-shishenme/)）
 > "我们将 cubemap 的 6 张贴图上每个像素对应的单位方向向量保存在 cubemapDirs 中。对于第 i 张贴图上坐标为 (x,y) 的方向向量你可以通过 cubemapDirs[i * width * height + y * width + x] 来访问，其中 width 和 height 分别表示贴图的宽和高。"
 
-### cubemapFaceDirections
 数组中第一与第二个方向分别为u和v的方向，第三个方向为面facing的方向（posx可能有些问题）
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/77127281/191861759-c57b1d4c-dfed-4a49-ac81-b056e97ec4ba.png">
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/77127281/191865585-84a6c655-c4b2-476a-b89f-b9f5bba7e880.png">
@@ -23,7 +22,6 @@
 * dwi在prt.cpp中有方程（CalcArea）
 
 只需将其组合便可完成预计算环境光照算法部分。
-
 
 
 # Reference
