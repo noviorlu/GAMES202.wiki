@@ -1,4 +1,4 @@
-# Glossy Precomputed Radiance Transfer
+# Glossy Precomp. Radiance Transfer
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/77127281/190879855-61c2d7e2-4742-4e85-81ed-d29194e8ec60.png">
 
 # 预计算环境光照算法
