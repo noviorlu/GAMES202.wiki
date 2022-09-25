@@ -41,6 +41,7 @@
 
 ## 笔记2. Diffuse shadowed
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/77127281/192161189-903a7f28-de3d-417f-b0d2-2aa9084fb037.png">
+
 增加Visibility可以只在代码中增加判断项，需要注意的是在判断 position v 出发的射线有没有和其他东西相交时，有则光线被block，return 0，如果没有才返回 H。
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/77127281/192160923-e2ef6444-0999-431d-8b2c-1cfe7f3cfe91.png">
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/77127281/192160945-e76ee511-9a96-431b-8b03-b6aa8caeac0d.png">
