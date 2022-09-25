@@ -27,7 +27,7 @@
 # Light Transport SHCoeffient
 直接使用spherical_harmonics.h中的ProjectFunction生成shCoeff，并存入m_TransportSHCoeffs中
 
-## Diffuse Unshadowed
+## 笔记1. Diffuse Unshadowed
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/77127281/192160062-b1a12349-a219-47c2-92c0-b6c1a38d8118.png">
 
 关于unshadowed的光照方程，我们之前已经计算了Li(x, wi)的SHcoefficient，现在需要计算的是在某一个Vertex上的Light Transport SHCoefficient。
@@ -35,6 +35,11 @@
 已知，
 * 该Vertex的Normal3f（n）
 * 在ProjectFunction中使用Monte Carlo随机生成的入射角（[phi,theta] => wi）
+
+### 小问题
+在判断 position v 出发的射线有没有和其他东西相交时，有则光线被block，return 0，如果没有才返回 H
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/77127281/192160923-e2ef6444-0999-431d-8b2c-1cfe7f3cfe91.png">
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/77127281/192160945-e76ee511-9a96-431b-8b03-b6aa8caeac0d.png">
 
 
 # Reference
