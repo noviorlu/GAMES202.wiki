@@ -36,6 +36,11 @@
 * 该Vertex的Normal3f（n）
 * 在ProjectFunction中使用Monte Carlo随机生成的入射角（[phi,theta] => wi）
 
+> Tips: 可以在prt.xml中更改type至unshadowed以便于测试
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/77127281/192161162-4c1ccccf-39ff-40ed-a17e-68deb4e58214.png">
+
+
+## 笔记2. Diffuse shadowed
 ### 小问题
 在判断 position v 出发的射线有没有和其他东西相交时，有则光线被block，return 0，如果没有才返回 H
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/77127281/192160923-e2ef6444-0999-431d-8b2c-1cfe7f3cfe91.png">
