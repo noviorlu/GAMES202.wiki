@@ -1,7 +1,7 @@
 # Glossy Precomp. Radiance Transfer
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/77127281/190879855-61c2d7e2-4742-4e85-81ed-d29194e8ec60.png">
 
-# 预计算环境光照算法
+# Light SHCoefficient
 ## 笔记1：关于cubemap（[论坛解释](https://games-cn.org/forums/topic/zuoye2-licubemapfacedirections-shishenme/)）
 > "我们将 cubemap 的 6 张贴图上每个像素对应的单位方向向量保存在 cubemapDirs 中。对于第 i 张贴图上坐标为 (x,y) 的方向向量你可以通过 cubemapDirs[i * width * height + y * width + x] 来访问，其中 width 和 height 分别表示贴图的宽和高。"
 
@@ -24,11 +24,22 @@
 
 只需将其组合便可完成预计算环境光照算法部分。
 
-# Diffuse Unshadowed
+# Light Transport SHCoeffient
+直接使用spherical_harmonics.h中的ProjectFunction生成shCoeff，并存入m_TransportSHCoeffs中
+
+## Diffuse Unshadowed
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/77127281/192160062-b1a12349-a219-47c2-92c0-b6c1a38d8118.png">
+关于unshadowed的光照方程，我们之前已经计算了Li(x, wi)的SHcoefficient，现在需要计算的是在某一个Vertex上的Light Transport SHCoefficient。
+
+已知，
+* 该Vertex的Normal3f（n）
+* 在ProjectFunction中使用Monte Carlo随机生成的入射角（[phi,theta] => wi）
 
 
 # Reference
 [Nori Compile Homework source](https://wjakob.github.io/nori/#guidelines)
 
 [Projection of Function](https://www.youtube.com/watch?v=uF3kxt2pPJk)
+
+[Lambda Function](https://www.youtube.com/watch?v=mWgmBBz0y8c)
 
