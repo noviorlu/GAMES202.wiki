@@ -24,6 +24,8 @@
 
 只需将其组合便可完成预计算环境光照算法部分。
 
+# Diffuse Unshadowed
+
 
 # Reference
 [Nori Compile Homework source](https://wjakob.github.io/nori/#guidelines)
