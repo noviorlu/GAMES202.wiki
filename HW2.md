@@ -29,6 +29,7 @@
 
 ## Diffuse Unshadowed
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/77127281/192160062-b1a12349-a219-47c2-92c0-b6c1a38d8118.png">
+
 关于unshadowed的光照方程，我们之前已经计算了Li(x, wi)的SHcoefficient，现在需要计算的是在某一个Vertex上的Light Transport SHCoefficient。
 
 已知，
