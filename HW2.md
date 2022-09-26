@@ -47,6 +47,9 @@
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/77127281/192160923-e2ef6444-0999-431d-8b2c-1cfe7f3cfe91.png">
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/77127281/192160945-e76ee511-9a96-431b-8b03-b6aa8caeac0d.png">
 
+## 笔记3. Interreflection
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/192189092-ae00cf89-43d4-4da6-a697-da4b4b82263e.png">
+
 
 # Reference
 [Nori Compile Homework source](https://wjakob.github.io/nori/#guidelines)
