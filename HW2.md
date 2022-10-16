@@ -63,6 +63,7 @@
 > prtFragment.glsl
 
 > prtVertex.glsl
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/77127281/196046271-76d8b12b-d7e7-4019-a515-2518bfd1db3c.png">
 
 # Reference
 [Nori Compile Homework source](https://wjakob.github.io/nori/#guidelines)
