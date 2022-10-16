@@ -49,6 +49,14 @@
 
 ## 笔记3. glsl中PRT shader
 因为GLSL中vector最长为4（xyzw）所以传SHcoefficient需要将vector9转换为mat3x3。使用tools.js中getMat3ValueFromRGB。
+更改文件为，
+> index.html （增加PRTMaterial.js）
+> engine.js （增加loadOBJ Mary使用PRTMaterial）
+> WebGLRenderer.js (设置Precompute Light uniform variable)
+> loadOBJ.js （增加PRTMaterial.js的调用）
+> PRTMaterial.js
+> prtFragment.glsl
+> prtVertex.glsl
 
 # Reference
 [Nori Compile Homework source](https://wjakob.github.io/nori/#guidelines)
