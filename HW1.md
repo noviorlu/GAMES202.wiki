@@ -1,4 +1,5 @@
 # Percentage Closer Soft Shadow
+![image](https://user-images.githubusercontent.com/77127281/197346050-dccd8aa8-eff3-40a4-b8c7-6528a459f26d.png)
 ![image](https://user-images.githubusercontent.com/77127281/197346008-8c2feb7a-b578-448e-ad8f-d08ee5af1f6e.png)
 
 # Part1. HARD SM
