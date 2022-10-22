@@ -1,4 +1,6 @@
 # Percentage Closer Soft Shadow
+![image](https://user-images.githubusercontent.com/77127281/197346008-8c2feb7a-b578-448e-ad8f-d08ee5af1f6e.png)
+
 # Part1. HARD SM
 ## 笔记1. 使用[mat4](https://github.com/stackgl/gl-mat4)实现LightMVP
 因为此作业中光源固定，所以在init的时候用js计算一次后pipeline不再重复计算，使用一下方程：
