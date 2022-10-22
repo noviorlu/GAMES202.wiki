@@ -1,4 +1,5 @@
-# HARD SM
+# Percentage Closer Soft Shadow
+# Part1. HARD SM
 ## 笔记1. 使用[mat4](https://github.com/stackgl/gl-mat4)实现LightMVP
 因为此作业中光源固定，所以在init的时候用js计算一次后pipeline不再重复计算，使用一下方程：
 > Model Transformation: translate, scale, rotate
@@ -32,13 +33,13 @@
 
 ![image](https://user-images.githubusercontent.com/77127281/174194497-a04b7274-3128-40e8-b07f-d5d35f799db9.png)
 
-# PCF
+# Part2. PCF
 ## 笔记1：[Uniform](https://mathworld.wolfram.com/DiskPointPicking.html) / Poission [Disk Sampling](https://codepen.io/arkhamwjz/pen/MWbqJNG?editors=1010) 
 在代码中我们可以看见两个需要传入[Random Seed](https://baike.baidu.com/item/%E9%9A%8F%E6%9C%BA%E7%A7%8D%E5%AD%90/9844665)的采样方程`poissonDiskSamples`和`uniformDiskSamples`，这两个方程会运算出以[0,0]点为圆心，1为半径的圆范围内随机生成的点，并将这些点存入`poissonDisk`组。我们需要做的就是将这个圆先**按比例扩大**radius后**平移至**`shadowCoord.xy`得到一系列采样点。
 
 ![image](https://user-images.githubusercontent.com/77127281/174400954-af2995f4-66a3-481d-a7c9-cdb56b7f107e.png)
 
-# PCSS
+# Part3. PCSS
 ## 笔记1：BlockerDepth 和 Penumbra
 只有avgBlockerDepth需要注意一下只算 current Viewing Depth > shadowMap Depth => Viewing Depth 比 ShadowMap Depth 深 => 此pixel被block
 * 注1：记得做blockerCounter为 0 的error check，若counter为0则visibility直接返回1.0
