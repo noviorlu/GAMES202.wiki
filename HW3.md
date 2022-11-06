@@ -5,4 +5,4 @@
 ## 笔记1. EvalDiffuse
 
 
-# WebGL是基于GLES，许多Function例如inverse(mat4)，textureSize(sampler2D)缺失。screenSpace raymarching将非常复杂，故跳过使用3D space raymarching
+### WebGL是基于GLES，许多Function例如inverse(mat4)，textureSize(sampler2D)缺失。screenSpace raymarching将非常复杂，故跳过使用3D space raymarching
