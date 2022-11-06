@@ -5,4 +5,4 @@
 ## 笔记1. EvalDiffuse
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/200186330-767b35de-b2b2-423a-9660-d5a1bd6e746e.png">
 
-> WebGL是基于GLES，许多Function例如inverse(mat4)，textureSize(sampler2D)缺失。screenSpace raymarching将非常复杂，故跳过使用3D space raymarching
+> [WebGL基于GLES](https://discourse.threejs.org/t/texturesize-error-fragment-shader/16884/2)，许多Function例如inverse(mat4)，textureSize(sampler2D)缺失。screenSpace raymarching将非常复杂，故跳过使用3D space raymarching
