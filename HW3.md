@@ -5,5 +5,9 @@
 ## 笔记1. EvalDiffuse
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/200186330-767b35de-b2b2-423a-9660-d5a1bd6e746e.png">
 
-> [WebGL基于GLES](https://discourse.threejs.org/t/texturesize-error-fragment-shader/16884/2)，许多Function例如inverse(mat4)，textureSize(sampler2D)缺失。screenSpace raymarching将非常复杂，故跳过使用3D space raymarching
-<img width="622" alt="image" src="https://user-images.githubusercontent.com/77127281/206607389-a1f84413-b1e7-4d37-8ab2-97fb91e84ce6.png">
+> [WebGL基于GLES](https://discourse.threejs.org/t/texturesize-error-fragment-shader/16884/2)，许多Function例如inverse(mat4)，textureSize(sampler2D)缺失。需要搜索GLES2为关键词的使用方法。
+https://github.com/godotengine/godot/issues/28885
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/206607389-a1f84413-b1e7-4d37-8ab2-97fb91e84ce6.png">
+https://godotengine.org/qa/36637/inverse-matrix-in-gles2-shader-3-1-alpha
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/206607883-e5ddaa92-d397-46af-a6de-766ecb3a3ab4.png">
+
