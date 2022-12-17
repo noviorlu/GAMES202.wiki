@@ -25,5 +25,4 @@
 ## 最终效果
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/77127281/208263455-95636297-74d7-4353-8960-bf53fbe5ccf0.png">
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/77127281/208264595-8b10fd24-88f6-4164-b8ef-590f4e7634c9.png">
-![image](https://user-images.githubusercontent.com/77127281/208264664-97ac5eb3-842c-4d21-84d7-697854cfe98d.png)
-
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/208264664-97ac5eb3-842c-4d21-84d7-697854cfe98d.png">
