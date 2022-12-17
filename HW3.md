@@ -16,5 +16,5 @@
 
 ## 笔记3. 蒙特卡洛采样方式
 > 代码中提供了SampleHemisphereUniform与SampleHemisphereCos两种采样方式。返回为Local半圆球中的随机方向。需要使用GAMES101中MVP TRANSFORMATION的camera transformation方式将local coordinate转至worldCoordinate。
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/208254503-6ceddd95-2f06-437d-b428-e32d2fb23866.pngg">
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/208254503-6ceddd95-2f06-437d-b428-e32d2fb23866.png">
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/208254232-d789003d-b359-4952-aba8-9ba3690f49ac.png">
