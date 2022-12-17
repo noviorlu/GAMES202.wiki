@@ -15,7 +15,7 @@
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/206607883-e5ddaa92-d397-46af-a6de-766ecb3a3ab4.png">
 
 ## 测试反射
-![image](https://user-images.githubusercontent.com/77127281/208263455-95636297-74d7-4353-8960-bf53fbe5ccf0.png)
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/77127281/208263455-95636297-74d7-4353-8960-bf53fbe5ccf0.png">
 
 ## 笔记3. 蒙特卡洛采样方式
 > 代码中提供了SampleHemisphereUniform与SampleHemisphereCos两种采样方式。返回为Local半圆球中的随机方向。需要使用GAMES101中MVP TRANSFORMATION的camera transformation方式将local coordinate转至worldCoordinate。
