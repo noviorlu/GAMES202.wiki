@@ -1,4 +1,6 @@
 # Glossy Precomp. Radiance Transfer
+![image](https://user-images.githubusercontent.com/77127281/209403831-4fdcc8a5-bfd3-4d60-9532-91fb9db9a862.png)
+
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/77127281/190879855-61c2d7e2-4742-4e85-81ed-d29194e8ec60.png">
 
 # Light SHCoefficient
