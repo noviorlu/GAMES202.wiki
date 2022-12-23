@@ -1,12 +1,13 @@
 # Screen Space Reflection
 ![image](https://user-images.githubusercontent.com/77127281/209403743-4b8d8113-4eaa-4ea2-a55c-e70e09a7bda0.png)
 
-# Part1. Direct Path
+# Topic 1. Direct Path
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/77127281/197346412-f90a227a-d501-4165-b403-0d6586c1b309.png">
 
 ## 笔记1. EvalDiffuse
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/77127281/200186330-767b35de-b2b2-423a-9660-d5a1bd6e746e.png">
 
+# Topic 2. Indirect Path
 ## 笔记2. [WebGL基于GLES](https://discourse.threejs.org/t/texturesize-error-fragment-shader/16884/2)(已放弃)
 > 许多Function例如inverse(mat4)，textureSize(sampler2D)缺失。需要搜索GLES2为关键词的使用方法。
 
