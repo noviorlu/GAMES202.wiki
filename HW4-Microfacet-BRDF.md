@@ -3,6 +3,7 @@
 
 ## Topic 1: Kulla-County Approximation
 ### 笔记1: `Eu`中的Fersnel Coefficient
-<img width="200" alt="image" src="https://user-images.githubusercontent.com/77127281/209407550-0add28ac-ae53-4215-a99c-535bfa7b0f3f.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/77127281/209407550-0add28ac-ae53-4215-a99c-535bfa7b0f3f.png">
+
 Kulla-County Approximation中核心观
 
