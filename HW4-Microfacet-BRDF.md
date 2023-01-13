@@ -9,8 +9,5 @@
 ### 笔记2: [蒙特卡洛积分](https://zhuanlan.zhihu.com/p/146144853)
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/212419168-02190d46-c6bd-44b2-b16f-818c64d62f41.png">
 
-`// NdotL equals cos(theta), cancels out with ui=cos(theta)`
-`float fr = (D * G) / (4.0f * NdotV * pdf);`
-
-* 别忘了最后还要乘一个`ui` term
-
+`float fr = (D * G) / (4.0f * NdotV * pdf);
+* 别忘了最后还要乘一个`ni = cos(theta)` term，[具体解释](https://games-cn.org/forums/topic/zuoye4qingjiao-eudejisuan/#post-16113)
