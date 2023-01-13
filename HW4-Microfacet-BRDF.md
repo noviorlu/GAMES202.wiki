@@ -3,7 +3,7 @@
 
 ## Topic 1: Kulla-County Approximation
 ### 笔记1: [`Eu`中的Fersnel Coefficient](https://games-cn.org/forums/topic/zuoye4feinieerxiang/)
-颜色的energy loss被放在了Fresnel term中，使用Albedo Map乘上Fresnel Coefficient。这部分能量损失并不在shadow Masking Term的考虑范围内。所以precompute Eu的时候不需要加入Fresnel Term（为1.0）
+> 颜色的energy loss被放在了Fresnel term中，使用Albedo Map乘上Fresnel Coefficient。这部分能量损失并不在shadow Masking Term的考虑范围内。所以precompute Eu的时候不需要加入Fresnel Term（为1.0）
 
 [关于Base Color Map，Diffuse Map，Albedo Map的区别](https://zhuanlan.zhihu.com/p/32256286)
 
