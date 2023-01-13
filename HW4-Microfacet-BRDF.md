@@ -12,7 +12,8 @@
 ### 笔记3:`ni = cos(theta)` term，[具体解释](https://games-cn.org/forums/topic/zuoye4qingjiao-eudejisuan/#post-16113)
 > 我们去看一下squareToCosineHemisphere这个蒙特卡洛积分中，他的求导单位是什么就明白了。
 
-> 蒙特卡洛积分是对连续函数的离散分析，他的sampleList中的Direction代表的是dwi立体角，而不是dudphi。也就意味着我们积分内的公式应当使用ZETAAAAAAAA的图片中的第一条。所以这里ni代表的就是cos（theta in）而不是ui。
+<img width="313" alt="image" src="https://user-images.githubusercontent.com/77127281/212429418-bd3b86a0-990b-41f6-b310-17564a14dbdc.png">
+> 蒙特卡洛积分是对连续函数的离散分析，他的sampleList中的Direction代表的是dwi立体角，而不是dudphi。也就意味着我们积分内的公式应当使用的图片中的第一条。所以这里ni代表的就是cos（theta in）而不是ui。
 
 > 最后单个离散积分的公式应当是`(F * D * G) / (4.0f * NdotV * NdotL) * NdotL / pdf`
 > 这里，
