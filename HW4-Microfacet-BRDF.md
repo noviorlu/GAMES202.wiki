@@ -18,9 +18,6 @@
 > 最后单个离散积分的公式应当是(F * D * G) / (4.0f * NdotV * NdotL) * NdotL / pdf
 
 > 这里，
-
-> (F * D * G) / (4.0f * NdotV * NdotL) 是 microfacet brdf
-
-> NdotL 是渲染方程带的 cos（theta in）
-
-> 1/pdf 是 蒙特卡洛积分公式自带（得回去复习一下了）
+> * (F * D * G) / (4.0f * NdotV * NdotL) 是 microfacet brdf
+> * NdotL 是渲染方程带的 cos（theta in）
+> * 1/pdf 是 蒙特卡洛积分公式自带（得回去复习一下了）
