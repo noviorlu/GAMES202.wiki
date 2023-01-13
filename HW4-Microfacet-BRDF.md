@@ -6,5 +6,6 @@
 > 颜色的energy loss被放在了Fresnel term中，使用Albedo Map乘上Fresnel Coefficient。这部分能量损失并不在shadow Masking Term的考虑范围内。所以precompute Eu的时候不需要加入Fresnel Term（为1.0）
 
 [关于Base Color Map，Diffuse Map，Albedo Map的区别](https://zhuanlan.zhihu.com/p/32256286)
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/212419168-02190d46-c6bd-44b2-b16f-818c64d62f41.png">
 
 
