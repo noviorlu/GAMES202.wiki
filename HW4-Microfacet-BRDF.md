@@ -21,3 +21,6 @@
 > * `(F * D * G) / (4.0f * NdotV * NdotL)` 是 microfacet brdf
 > * `NdotL` 是渲染方程带的 cos（theta in）
 > * `1/pdf` 是 蒙特卡洛积分公式自带（得回去复习一下了）
+
+## Topic 2: ImportanceSampleGGX
+[Importance Sampling](https://patapom.com/blog/Math/ImportanceSampling/)
