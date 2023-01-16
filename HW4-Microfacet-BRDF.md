@@ -24,3 +24,6 @@
 
 ## Topic 2: ImportanceSampleGGX
 [Importance Sampling](https://patapom.com/blog/Math/ImportanceSampling/)
+
+## RESULT
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/212588284-84cb01b0-752e-46cc-8c7e-551e33cf2b04.png">
