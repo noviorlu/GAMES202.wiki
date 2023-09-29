@@ -25,7 +25,7 @@
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/208254232-d789003d-b359-4952-aba8-9ba3690f49ac.png">
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/208254939-a7b9aa81-d692-4e7f-95a2-4c02887e5e10.png">
 
-## 最终效果
+## Final Effect
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/77127281/208263455-95636297-74d7-4353-8960-bf53fbe5ccf0.png">
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/77127281/208264595-8b10fd24-88f6-4164-b8ef-590f4e7634c9.png">
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/77127281/208264664-97ac5eb3-842c-4d21-84d7-697854cfe98d.png">
